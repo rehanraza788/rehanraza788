@@ -12,9 +12,6 @@
 - Git & GitHub
 
 ## 📌 Projects
-### 🔹 Admin Dashboard (In Progress)
-- Built using React.js, Zustand, Tailwind CSS
-- Includes authentication, charts, and API integration
 
 ### 🔹 E-commerce Web App
 - Product listing, cart system, responsive UI
