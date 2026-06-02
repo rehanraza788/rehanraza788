@@ -1,4 +1,4 @@
-# Hi, I'm Mohd Rehan Raza 👋
+# Hi, I'm Mohd Rehan Raza 
 
 🚀 Frontend Developer (React.js) with 2+ years of experience  
 💻 Skilled in building scalable and responsive web applications  
